@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CountryScope | Explore Countries & Weather</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== Navbar ===== -->
+    <nav class="navbar">
+        <div class="logo">🌍 Country<span>Scope</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#results">Countries</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- ===== Hero + Search ===== -->
+    <header class="hero" id="home">
+        <h1>Discover Every Country</h1>
+        <p>Search any country to see its flag, capital, currency, population and live weather.</p>
+
+        <div class="search-area">
+            <input type="text" id="searchBox" placeholder="Type a country name... e.g. Bangladesh" onkeypress="if (event.key == 'Enter') connect()">
+            <button onclick="connect()">Search</button>
+        </div>
+    </header>
+
+    <!-- ===== Results ===== -->
+    <main id="results">
+        <p id="message" class="message">Start by searching for a country above.</p>
+        <div id="displayArea"></div>
+    </main>
+
+    <!-- ===== About ===== -->
+    <section class="about" id="about">
+        <h2>About This Project</h2>
+        <p>
+            CountryScope uses the <b>REST Countries API</b> for country information and the
+            <b>Open-Meteo API</b> for live weather of each country's capital city.
+        </p>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <h3>Country<span>Scope</span></h3>
+
+            </div>
+            <div>
+                <p>Made by <b> Alif</b></p>
+                </p>
+            </div>
+            <div>
+                <p>Data: <a href="https://restcountries.com/" target="_blank">REST Countries</a></p>
+                <p>Weather: <a href="https://open-meteo.com/" target="_blank">Open-Meteo</a></p>
+            </div>
+        </div>
+        <p class="copyright">© 2026 CountryScope · Independent University, Bangladesh</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
